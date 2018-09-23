@@ -20,8 +20,8 @@
   * Owner
   * Description
   * Photos
-  * Guideline tagging w/ "other"
-  * Nested Category tagging
+  * Guideline tagging plus free-form "other"
+  * Nested Category tagging (https://github.com/radiac/django-tagulous)
   * Storage location
   * Clearance requirement - None, owner, any cleared user
   * notify owner of borrow
