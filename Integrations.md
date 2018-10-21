@@ -10,3 +10,8 @@ https://app.dependabot.com/accounts/bkmakerspace/repos
 Automated code reviews
 
 https://www.codefactor.io/repository/github/bkmakerspace/toolhub
+
+## TravisCI
+Test runner and code lint checking
+
+https://travis-ci.com/bkmakerspace/toolhub/
