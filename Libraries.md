@@ -8,6 +8,9 @@ The main web framework used in the project.
 
 ## django-tagulous
 ## django-extensions
+## django-markdownx
+## django-jinja-markdown
+## django-colorful
 ## jinja2 and django-jinja
 Jinja2 is a templating engine for python applications with many modern features. To learn about jinja2 syntax and semantics visit the template designer documentation: http://jinja.pocoo.org/docs/2.10/templates/
 
@@ -17,6 +20,8 @@ https://github.com/niwinz/django-jinja
 ## django-crispy-forms
 
 ## catalog
+Flexible enums
+https://github.com/jsatt/python-catalog
 
 ## Transitions
 https://github.com/pytransitions/transitions
