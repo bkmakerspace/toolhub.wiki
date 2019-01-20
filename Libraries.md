@@ -34,6 +34,9 @@ Helps generate forms with support for Bootstrap 4
 ## [django-filter](https://github.com/carltongibson/django-filter/)
 Automated form generation for queryset filtering. Can be used in many places. Currently used to filter the tool list pages.
 
+## [django-qr-code](https://github.com/dprog-philippe-docourt/django-qr-code)
+QR code generator, used to make links to tool detail pages.
+
 ## [pycatalog](https://github.com/jsatt/python-catalog)
 Flexible enums
 
