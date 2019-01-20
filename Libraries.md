@@ -18,9 +18,6 @@ Misc utilities, abstract models, commands to help with Django app development
 ## [django-markdownx](https://github.com/neutronX/django-markdownx/)
 markdown preview and saving model fields
 
-## [django-jinja-markdown](https://github.com/pmac/django-jinja-markdown)
-Add support of parsing markdown formatted text and outputting it in Jinja templates.
-
 ## [django-colorful](https://github.com/charettes/django-colorful)
 Color model fields, stored a hex color to be used in interfaces.
 
