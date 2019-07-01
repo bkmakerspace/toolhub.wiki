@@ -15,6 +15,6 @@ TOOLHUB={'auth': {'use_allauth': True, 'use_password_auth': True, 'slack': {'req
 
 In this case the `member` channel subscription enables the users to access toolhub.
 
-Then add a new social app with your slack client keys in the django admin: https://<your site>/admin/socialaccount/socialapp/add/
+Then add a new social app with your slack client keys in the django admin: https://\<your site\>/admin/socialaccount/socialapp/add/
 
 Visit the login page for toolhub and try out the integration!
